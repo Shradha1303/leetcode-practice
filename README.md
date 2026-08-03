@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0486-predict-the-winner](https://github.com/Shradha1303/leetcode-practice/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/Shradha1303/leetcode-practice/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/Shradha1303/leetcode-practice/tree/master/1406-stone-game-iii) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Shradha1303/leetcode-practice/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Shradha1303/leetcode-practice/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## String
@@ -48,11 +49,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0486-predict-the-winner](https://github.com/Shradha1303/leetcode-practice/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/Shradha1303/leetcode-practice/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/Shradha1303/leetcode-practice/tree/master/1406-stone-game-iii) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/Shradha1303/leetcode-practice/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/Shradha1303/leetcode-practice/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/Shradha1303/leetcode-practice/tree/master/1406-stone-game-iii) |
 ## Recursion
 |  |
 | ------- |
@@ -62,4 +65,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0486-predict-the-winner](https://github.com/Shradha1303/leetcode-practice/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/Shradha1303/leetcode-practice/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/Shradha1303/leetcode-practice/tree/master/1406-stone-game-iii) |
+## Minimax
+|  |
+| ------- |
+| [1406-stone-game-iii](https://github.com/Shradha1303/leetcode-practice/tree/master/1406-stone-game-iii) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [1406-stone-game-iii](https://github.com/Shradha1303/leetcode-practice/tree/master/1406-stone-game-iii) |
 <!---LeetCode Topics End-->
