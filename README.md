@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/Shradha1303/leetcode-practice/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/Shradha1303/leetcode-practice/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/Shradha1303/leetcode-practice/tree/master/1406-stone-game-iii) |
+| [1563-stone-game-v](https://github.com/Shradha1303/leetcode-practice/tree/master/1563-stone-game-v) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Shradha1303/leetcode-practice/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Shradha1303/leetcode-practice/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Shradha1303/leetcode-practice/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/Shradha1303/leetcode-practice/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/Shradha1303/leetcode-practice/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/Shradha1303/leetcode-practice/tree/master/1406-stone-game-iii) |
+| [1563-stone-game-v](https://github.com/Shradha1303/leetcode-practice/tree/master/1563-stone-game-v) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Shradha1303/leetcode-practice/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Shradha1303/leetcode-practice/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Dynamic Programming
@@ -65,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/Shradha1303/leetcode-practice/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/Shradha1303/leetcode-practice/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/Shradha1303/leetcode-practice/tree/master/1406-stone-game-iii) |
+| [1563-stone-game-v](https://github.com/Shradha1303/leetcode-practice/tree/master/1563-stone-game-v) |
 ## Recursion
 |  |
 | ------- |
@@ -75,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/Shradha1303/leetcode-practice/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/Shradha1303/leetcode-practice/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/Shradha1303/leetcode-practice/tree/master/1406-stone-game-iii) |
+| [1563-stone-game-v](https://github.com/Shradha1303/leetcode-practice/tree/master/1563-stone-game-v) |
 ## Minimax
 |  |
 | ------- |
