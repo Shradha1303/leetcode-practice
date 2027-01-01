@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Shradha1303/leetcode-practice/tree/master/0278-first-bad-version) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Shradha1303/leetcode-practice/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Breadth-First Search
 |  |
@@ -134,4 +135,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Shradha1303/leetcode-practice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Shradha1303/leetcode-practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
